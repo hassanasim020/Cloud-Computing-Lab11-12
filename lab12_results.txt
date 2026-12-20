@@ -1,0 +1,5 @@
+Clean records: 53775 | Train: 43020 | Test: 10755
+MAE: 276.27
+RMSE: 534.99
+R2: 0.9819
+Example prediction: $704.25
